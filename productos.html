@@ -10,75 +10,99 @@
 
 <body>
     <header>
-    <div class="header-top">
-        <a href="index.html" class="logo">
-            <img src="img/logo.png" alt="Logo">
-        </a>
-        
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li class="dropdown">
-                    <a href="productos.html">Productos</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="productos.html?categoria=neumáticos">Neumáticos</a></li>
-                        <li><a href="productos.html?categoria=llantas">Llantas</a></li>
-                        <li><a href="productos.html?categoria=baterías">Baterías</a></li>
-                        <li><a href="productos.html?categoria=aceites">Aceites</a></li>
-                        <li><a href="productos.html?categoria=frenos">Frenos</a></li>
-                        <li><a href="productos.html?categoria=transmisión">Transmisión</a></li>
-                        <li><a href="productos.html?categoria=accesorios">Accesorios</a></li>
-                        <li><a href="productos.html?categoria=iluminación">Iluminación</a></li>
-                        <li><a href="productos.html?categoria=aerodinámica">Aerodinámica</a></li>
-                    </ul>
-                </li>
-                <li><a href="about.html">Sobre nosotros</a></li>
-            </ul>
-        </nav>
-        
-        <input type="text" id="buscador" placeholder="Buscar productos...">
-        
-        <a href="carrito.html" class="carrito" id="carrito-link">🛒 <span id="carrito-count">(0)</span></a>
-    </div>
-</header>
-    <section id="hero-productos">
-        <h1>Nuestro Catálogo</h1>
-        <p>Encuentra todo lo que necesitas para tu vehículo</p>
-    </section>
-    <section id="catalogo">
-        <div class="filtros-sidebar">
-            <h3>Filtrar por</h3>
+        <div class="header-top">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo">
+            </a>
 
-            <!-- FILTRO POR CATEGORÍA -->
+            <button class="hamburguesa" id="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html">Productos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="productos.html?categoria=neumáticos">Neumáticos</a></li>
+                            <li><a href="productos.html?categoria=llantas">Llantas</a></li>
+                            <li><a href="productos.html?categoria=baterías">Baterías</a></li>
+                            <li><a href="productos.html?categoria=aceites">Aceites</a></li>
+                            <li><a href="productos.html?categoria=frenos">Frenos</a></li>
+                            <li><a href="productos.html?categoria=transmisión">Transmisión</a></li>
+                            <li><a href="productos.html?categoria=accesorios">Accesorios</a></li>
+                            <li><a href="productos.html?categoria=iluminación">Iluminación</a></li>
+                            <li><a href="productos.html?categoria=aerodinámica">Aerodinámica</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                </ul>
+            </nav>
+
+            <input type="text" id="buscador" placeholder="Buscar productos...">
+
+            <a href="carrito.html" class="carrito" id="carrito-link">🛒 <span id="carrito-count">(0)</span></a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero-productos">
+        <h1>Nuestros Productos</h1>
+        <p>Encuentra la pieza que necesitas</p>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo">
+        <!-- BOTÓN FILTROS (solo móvil) -->
+        <button class="boton-filtros" id="boton-filtros">
+            ⚙️ Filtros
+        </button>
+
+        <!-- FILTROS SIDEBAR -->
+        <aside class="filtros-sidebar" id="filtros-sidebar">
+            <button class="cerrar-filtros" id="cerrar-filtros">✕ Cerrar</button>
+            <h3>Filtros</h3>
+
+            <h4>Categorías</h4>
             <div class="filtro">
-                <h4>Categoría</h4>
                 <label><input type="checkbox"> Neumáticos</label>
                 <label><input type="checkbox"> Llantas</label>
                 <label><input type="checkbox"> Baterías</label>
                 <label><input type="checkbox"> Aceites</label>
                 <label><input type="checkbox"> Frenos</label>
+                <label><input type="checkbox"> Transmisión</label>
+                <label><input type="checkbox"> Accesorios</label>
+                <label><input type="checkbox"> Iluminación</label>
+                <label><input type="checkbox"> Aerodinámica</label>
             </div>
 
-            <!-- FILTRO POR PRECIO -->
+            <h4>Precio</h4>
             <div class="filtro">
-                <h4>Precio</h4>
                 <label><input type="checkbox"> 0-50€</label>
                 <label><input type="checkbox"> 50-100€</label>
                 <label><input type="checkbox"> 100-200€</label>
                 <label><input type="checkbox"> +200€</label>
             </div>
 
-            <!-- FILTRO POR MARCA -->
+            <h4>Marca</h4>
             <div class="filtro">
-                <h4>Marca</h4>
                 <label><input type="checkbox"> Michelin</label>
+                <label><input type="checkbox"> Castrol</label>
+                <label><input type="checkbox"> Brembo</label>
+                <label><input type="checkbox"> Volta</label>
+                <label><input type="checkbox"> Mobil</label>
+                <label><input type="checkbox"> Racing</label>
                 <label><input type="checkbox"> Bridgestone</label>
-                <label><input type="checkbox"> Goodyear</label>
-                <label><input type="checkbox"> Continental</label>
+                <label><input type="checkbox"> Bosch</label>
             </div>
-        </div>
-        <div class="productos-container">
-            <div class="productos-box">
+        </aside>
+
+        <!-- PRODUCTOS -->
+        <div>
+            <div class="productos-box" id="productos-box">
                 <!-- 1. Neumáticos Premium -->
                 <div class="producto" data-categoria="neumáticos" data-precio="199.99" data-marca="michelin">
                     <img src="img/neumaticos-premium.jpg" alt="Neumáticos">
@@ -281,18 +305,11 @@
             </div>
             <div id="sin-resultados" style="display: none; text-align: center; padding: 40px;">
                 <h3>No se encontraron productos</h3>
-                <p>Intenta cambiar los filtros para ver más resultados</p>
+                <p>Intenta con otros filtros o términos de búsqueda</p>
             </div>
         </div>
     </section>
-    <section id="newsletter">
-        <h2>Suscríbete a nuestro boletín</h2>
-        <p>Recibe ofertas exclusivas y novedades directamente en tu email</p>
-        <form id="form-newsletter">
-            <input type="email" placeholder="Tu email" required>
-            <button type="submit" class="btn">Suscribirse</button>
-        </form>
-    </section>
+
     <footer>
         <div class="footer-content">
             <div class="footer-section">
@@ -329,6 +346,7 @@
             <p>&copy; 2024 Piezas Automotrices. Todos los derechos reservados.</p>
         </div>
     </footer>
+
     <script src="script.js"></script>
 </body>
 

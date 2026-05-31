@@ -1,3 +1,42 @@
+// MENÚ HAMBURGUESA
+const hamburguesa = document.getElementById('menu-hamburguesa');
+const navMenu = document.getElementById('nav-menu');
+
+if (hamburguesa) {
+    hamburguesa.addEventListener('click', function() {
+        hamburguesa.classList.toggle('activo');
+        navMenu.classList.toggle('activo');
+    });
+
+    // Cerrar menú al hacer click en un link
+    document.querySelectorAll('#nav-menu a').forEach(link => {
+        link.addEventListener('click', function() {
+            hamburguesa.classList.remove('activo');
+            navMenu.classList.remove('activo');
+        });
+    });
+}
+
+// BOTÓN FILTROS (MÓVIL)
+const botonFiltros = document.getElementById('boton-filtros');
+const filtrosSidebar = document.getElementById('filtros-sidebar');
+const cerrarFiltros = document.getElementById('cerrar-filtros');
+
+if (botonFiltros) {
+    botonFiltros.addEventListener('click', function() {
+        botonFiltros.classList.toggle('activo');
+        filtrosSidebar.classList.toggle('activo');
+    });
+
+    // Cerrar filtros con botón X
+    if (cerrarFiltros) {
+        cerrarFiltros.addEventListener('click', function() {
+            botonFiltros.classList.remove('activo');
+            filtrosSidebar.classList.remove('activo');
+        });
+    }
+}
+
 // Función para actualizar el contador al cargar
 function actualizarContador() {
     let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
@@ -51,7 +90,7 @@ botonesAgregar.forEach(function (boton) {
         e.preventDefault();
 
         // Obtén el atributo data-product del botón
-        const productId = parseInt(boton.getAttribute('data-product'));  // ← AÑADE parseInt()
+        const productId = parseInt(boton.getAttribute('data-product'));
 
         // Muestra en consola para verificar (opcional)
         console.log('Producto agregado:', productId);
@@ -60,7 +99,7 @@ botonesAgregar.forEach(function (boton) {
         let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
 
         // Añade el producto al carrito
-        carrito.push(productId);  // ← Ahora es número
+        carrito.push(productId);
 
         // Guarda en localStorage
         localStorage.setItem('carrito', JSON.stringify(carrito));
@@ -441,3 +480,5 @@ function cargarCarrito() {
 if (document.getElementById('tbody-carrito')) {
     cargarCarrito();
 }
+
+console.log('✅ E-commerce cargado correctamente');

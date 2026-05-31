@@ -10,37 +10,43 @@
 
 <body>
     <header>
-    <div class="header-top">
-        <a href="index.html" class="logo">
-            <img src="img/logo.png" alt="Logo">
-        </a>
-        
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li class="dropdown">
-                    <a href="productos.html">Productos</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="productos.html?categoria=neumáticos">Neumáticos</a></li>
-                        <li><a href="productos.html?categoria=llantas">Llantas</a></li>
-                        <li><a href="productos.html?categoria=baterías">Baterías</a></li>
-                        <li><a href="productos.html?categoria=aceites">Aceites</a></li>
-                        <li><a href="productos.html?categoria=frenos">Frenos</a></li>
-                        <li><a href="productos.html?categoria=transmisión">Transmisión</a></li>
-                        <li><a href="productos.html?categoria=accesorios">Accesorios</a></li>
-                        <li><a href="productos.html?categoria=iluminación">Iluminación</a></li>
-                        <li><a href="productos.html?categoria=aerodinámica">Aerodinámica</a></li>
-                    </ul>
-                </li>
-                <li><a href="about.html">Sobre nosotros</a></li>
-            </ul>
-        </nav>
-        
-        <input type="text" id="buscador" placeholder="Buscar productos...">
-        
-        <a href="carrito.html" class="carrito" id="carrito-link">🛒 <span id="carrito-count">(0)</span></a>
-    </div>
-</header>
+        <div class="header-top">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo">
+            </a>
+
+            <button class="hamburguesa" id="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html">Productos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="productos.html?categoria=neumáticos">Neumáticos</a></li>
+                            <li><a href="productos.html?categoria=llantas">Llantas</a></li>
+                            <li><a href="productos.html?categoria=baterías">Baterías</a></li>
+                            <li><a href="productos.html?categoria=aceites">Aceites</a></li>
+                            <li><a href="productos.html?categoria=frenos">Frenos</a></li>
+                            <li><a href="productos.html?categoria=transmisión">Transmisión</a></li>
+                            <li><a href="productos.html?categoria=accesorios">Accesorios</a></li>
+                            <li><a href="productos.html?categoria=iluminación">Iluminación</a></li>
+                            <li><a href="productos.html?categoria=aerodinámica">Aerodinámica</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                </ul>
+            </nav>
+
+            <input type="text" id="buscador" placeholder="Buscar productos...">
+
+            <a href="carrito.html" class="carrito" id="carrito-link">🛒 <span id="carrito-count">(0)</span></a>
+        </div>
+    </header>
 
     <!-- HERO -->
     <section id="hero-productos">

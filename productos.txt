@@ -1,0 +1,199 @@
+<!-- 1. Neumáticos Premium -->
+                <div class="producto" data-categoria="neumáticos" data-precio="199.99" data-marca="michelin">
+                    <img src="img/neumaticos-premium.jpg" alt="Neumáticos">
+                    <h3>Neumáticos Premium Michelin</h3>
+                    <p>Neumáticos diseñados para ofrecer un agarre excepcional y durabilidad.</p>
+                    <p class="precio">199.99€</p>
+                    <a href="producto.html?id=1" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="1">Agregar al carrito</button>
+                </div>
+
+                <!-- 2. Aceites Motor Premium -->
+                <div class="producto" data-categoria="aceites" data-precio="49.99" data-marca="castrol">
+                    <img src="img/aceite-premium.jpg" alt="Aceites">
+                    <h3>Aceites Motor Castrol Premium</h3>
+                    <p>Aceites de alta calidad para el cuidado de tu motor.</p>
+                    <p class="precio">49.99€</p>
+                    <a href="producto.html?id=2" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="2">Agregar al carrito</button>
+                </div>
+
+                <!-- 3. Pastillas de Freno -->
+                <div class="producto" data-categoria="frenos" data-precio="89.99" data-marca="brembo">
+                    <img src="img/frenos-brembo.jpg" alt="Frenos">
+                    <h3>Pastillas de Freno Brembo</h3>
+                    <p>Frenos de alta calidad para un frenado seguro y eficiente.</p>
+                    <p class="precio">89.99€</p>
+                    <a href="producto.html?id=3" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="3">Agregar al carrito</button>
+                </div>
+
+                <!-- 4. Batería de Coche -->
+                <div class="producto" data-categoria="baterías" data-precio="129.99" data-marca="volta">
+                    <img src="img/bateria-volta.jpg" alt="Baterías">
+                    <h3>Batería Volta Power Plus</h3>
+                    <p>Baterías de alta calidad para un arranque confiable y rendimiento óptimo.</p>
+                    <p class="precio">129.99€</p>
+                    <a href="producto.html?id=4" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="4">Agregar al carrito</button>
+                </div>
+
+                <!-- 5. Fluido de Transmisión -->
+                <div class="producto" data-categoria="transmisión" data-precio="39.99" data-marca="mobil">
+                    <img src="img/fluido-transmision.webp" alt="Transmisión">
+                    <h3>Fluido de Transmisión Mobil</h3>
+                    <p>Fluidos de transmisión de alta calidad para rendimiento óptimo.</p>
+                    <p class="precio">39.99€</p>
+                    <a href="producto.html?id=5" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="5">Agregar al carrito</button>
+                </div>
+
+                <!-- 6. Spoiler Aerodinámico -->
+                <div class="producto" data-categoria="aerodinámica" data-precio="259.99" data-marca="racing">
+                    <img src="img/spoiler-aerodinamico.jpg" alt="Aerodinámica">
+                    <h3>Spoiler Aerodinámico Racing</h3>
+                    <p>Componentes de aerodinámica para mejorar el rendimiento y eficiencia.</p>
+                    <p class="precio">259.99€</p>
+                    <a href="producto.html?id=6" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="6">Agregar al carrito</button>
+                </div>
+
+                <!-- 7. Llantas Deportivas -->
+                <div class="producto" data-categoria="llantas" data-precio="179.99" data-marca="bridgestone">
+                    <img src="img/llantas-bridgestone.jpg" alt="Llantas">
+                    <h3>Llantas Deportivas Bridgestone</h3>
+                    <p>Llantas deportivas para mejorar el estilo y rendimiento.</p>
+                    <p class="precio">179.99€</p>
+                    <a href="producto.html?id=7" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="7">Agregar al carrito</button>
+                </div>
+
+                <!-- 8. Filtro de Aire Premium -->
+                <div class="producto" data-categoria="accesorios" data-precio="34.99" data-marca="bosch">
+                    <img src="img/filtro-aire.avif" alt="Filtro de Aire">
+                    <h3>Filtro de Aire Bosch Premium</h3>
+                    <p>Filtro de aire de alta eficiencia para mejor rendimiento del motor.</p>
+                    <p class="precio">34.99€</p>
+                    <a href="producto.html?id=8" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="8">Agregar al carrito</button>
+                </div>
+
+                <!-- 9. Amortiguadores Ajustables -->
+                <div class="producto" data-categoria="accesorios" data-precio="219.99" data-marca="bilstein">
+                    <img src="img/amortiguadores.jpg" alt="Amortiguadores">
+                    <h3>Amortiguadores Bilstein Ajustables</h3>
+                    <p>Amortiguadores ajustables para mejor comodidad y control.</p>
+                    <p class="precio">219.99€</p>
+                    <a href="producto.html?id=9" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="9">Agregar al carrito</button>
+                </div>
+
+                <!-- 10. Pastillas de Embrague -->
+                <div class="producto" data-categoria="transmisión" data-precio="79.99" data-marca="textar">
+                    <img src="img/pastillas-embrague.jpg" alt="Pastillas de Embrague">
+                    <h3>Pastillas de Embrague Textar</h3>
+                    <p>Pastillas de embrague duraderas para cambios suaves.</p>
+                    <p class="precio">79.99€</p>
+                    <a href="producto.html?id=10" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="10">Agregar al carrito</button>
+                </div>
+
+                <!-- 11. Bujías de Iridio -->
+                <div class="producto" data-categoria="accesorios" data-precio="24.99" data-marca="ngk">
+                    <img src="img/bujias.jpg" alt="Bujías">
+                    <h3>Bujías de Iridio NGK</h3>
+                    <p>Bujías de iridio para mejor encendido y eficiencia.</p>
+                    <p class="precio">24.99€</p>
+                    <a href="producto.html?id=11" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="11">Agregar al carrito</button>
+                </div>
+
+                <!-- 12. Sistema de Escape Deportivo -->
+                <div class="producto" data-categoria="aerodinámica" data-precio="349.99" data-marca="akrapovic">
+                    <img src="img/escape.png" alt="Sistema de Escape">
+                    <h3>Sistema de Escape Akrapovic</h3>
+                    <p>Sistema de escape deportivo para mejor sonido y rendimiento.</p>
+                    <p class="precio">349.99€</p>
+                    <a href="producto.html?id=12" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="12">Agregar al carrito</button>
+                </div>
+
+                <!-- 13. Neumáticos Goodyear -->
+                <div class="producto" data-categoria="neumáticos" data-precio="189.99" data-marca="goodyear">
+                    <img src="img/neumaticos-goodyear.jpg" alt="Neumáticos">
+                    <h3>Neumáticos Goodyear Comfort</h3>
+                    <p>Neumáticos con excelente tracción y confort de conducción.</p>
+                    <p class="precio">189.99€</p>
+                    <a href="producto.html?id=13" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="13">Agregar al carrito</button>
+                </div>
+
+                <!-- 14. Aceite Shell Helix -->
+                <div class="producto" data-categoria="aceites" data-precio="45.99" data-marca="shell">
+                    <img src="img/aceite-shell.jpg" alt="Aceite">
+                    <h3>Aceite Shell Helix Ultra</h3>
+                    <p>Aceite sintético de máxima protección para tu motor.</p>
+                    <p class="precio">45.99€</p>
+                    <a href="producto.html?id=14" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="14">Agregar al carrito</button>
+                </div>
+
+                <!-- 15. Pastillas Textar -->
+                <div class="producto" data-categoria="frenos" data-precio="94.99" data-marca="textar">
+                    <img src="img/frenos-textar.png" alt="Frenos">
+                    <h3>Pastillas Textar Ceramic</h3>
+                    <p>Pastillas cerámicas con bajo ruido y larga duración.</p>
+                    <p class="precio">94.99€</p>
+                    <a href="producto.html?id=15" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="15">Agregar al carrito</button>
+                </div>
+
+                <!-- 16. Batería Varta -->
+                <div class="producto" data-categoria="baterías" data-precio="139.99" data-marca="varta">
+                    <img src="img/bateria-varta.jpg" alt="Batería">
+                    <h3>Batería Varta Silver Dynamic</h3>
+                    <p>Batería de larga vida útil con gran potencia de arranque.</p>
+                    <p class="precio">139.99€</p>
+                    <a href="producto.html?id=16" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="16">Agregar al carrito</button>
+                </div>
+
+                <!-- 17. Faros LED Osram -->
+                <div class="producto" data-categoria="iluminación" data-precio="84.99" data-marca="osram">
+                    <img src="img/faros-led.jpg" alt="Faros">
+                    <h3>Faros LED Osram Night Breaker</h3>
+                    <p>Faros LED con mayor luminosidad y larga duración.</p>
+                    <p class="precio">84.99€</p>
+                    <a href="producto.html?id=17" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="17">Agregar al carrito</button>
+                </div>
+
+                <!-- 18. Llantas Continental -->
+                <div class="producto" data-categoria="llantas" data-precio="169.99" data-marca="continental">
+                    <img src="img/llantas-continental.jpg" alt="Llantas">
+                    <h3>Llantas Continental Sport</h3>
+                    <p>Llantas de aleación ligera con diseño aerodinámico.</p>
+                    <p class="precio">169.99€</p>
+                    <a href="producto.html?id=18" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="18">Agregar al carrito</button>
+                </div>
+
+                <!-- 19. Pastilla Freno Avanzado -->
+                <div class="producto" data-categoria="frenos" data-precio="99.99" data-marca="brembo">
+                    <img src="img/frenos-premium.jpg" alt="Frenos">
+                    <h3>Pastillas Brembo Xtra Plus</h3>
+                    <p>Pastillas de freno de alto rendimiento con máxima seguridad.</p>
+                    <p class="precio">99.99€</p>
+                    <a href="producto.html?id=19" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="19">Agregar al carrito</button>
+                </div>
+
+                <!-- 20. Filtro Combustible Bosch -->
+                <div class="producto" data-categoria="accesorios" data-precio="29.99" data-marca="bosch">
+                    <img src="img/filtro-combustible.jpg" alt="Filtro">
+                    <h3>Filtro de Combustible Bosch</h3>
+                    <p>Filtro de combustible de alta eficiencia para mejor rendimiento.</p>
+                    <p class="precio">29.99€</p>
+                    <a href="producto.html?id=20" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="20">Agregar al carrito</button>
+                </div>
