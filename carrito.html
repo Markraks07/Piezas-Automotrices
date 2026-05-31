@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo">
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html">Productos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="productos.html?categoria=neumáticos">Neumáticos</a></li>
+                            <li><a href="productos.html?categoria=llantas">Llantas</a></li>
+                            <li><a href="productos.html?categoria=baterías">Baterías</a></li>
+                            <li><a href="productos.html?categoria=aceites">Aceites</a></li>
+                            <li><a href="productos.html?categoria=frenos">Frenos</a></li>
+                            <li><a href="productos.html?categoria=transmisión">Transmisión</a></li>
+                            <li><a href="productos.html?categoria=accesorios">Accesorios</a></li>
+                            <li><a href="productos.html?categoria=iluminación">Iluminación</a></li>
+                            <li><a href="productos.html?categoria=aerodinámica">Aerodinámica</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                </ul>
+            </nav>
+
+            <input type="text" id="buscador" placeholder="Buscar productos...">
+
+            <a href="carrito.html" class="carrito" id="carrito-link">🛒 <span id="carrito-count">(0)</span></a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero-productos">
+        <h1>Tu Carrito de Compras</h1>
+        <p>Revisa y confirma tu pedido</p>
+    </section>
+
+    <!-- CARRITO CONTENIDO -->
+    <section id="carrito-contenido">
+        <div class="carrito-box">
+            <div class="carrito-productos">
+                <table class="tabla-carrito">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-carrito">
+                        <!-- AQUÍ SE LLENAN LOS PRODUCTOS CON JAVASCRIPT -->
+                    </tbody>
+                </table>
+
+                <div id="carrito-vacio" style="display: none; text-align: center; padding: 40px;">
+                    <h3>Tu carrito está vacío</h3>
+                    <p style="margin-bottom: 20px;">Ve a productos para añadir artículos</p>
+                    <a href="productos.html" class="btn">Volver a productos</a>
+                </div>
+                <div class="carrito-resumen">
+                    <div class="resumen-box">
+                        <h2>Resumen del pedido</h2>
+
+                        <div class="resumen-fila">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">0.00€</span>
+                        </div>
+
+                        <div class="resumen-fila">
+                            <span>IVA (21%):</span>
+                            <span id="iva">0.00€</span>
+                        </div>
+
+                        <div class="resumen-fila resumen-total">
+                            <span>Total:</span>
+                            <span id="total">0.00€</span>
+                        </div>
+
+                        <button class="btn" id="proceder-pago" onclick="alertaPago()">Proceder al pago</button>
+                        <a href="productos.html" class="btn btn-secondary">Seguir comprando</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Sobre Nosotros</h4>
+                <p>Somos la tienda online líder en piezas automotrices de calidad.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <p>
+                    <a href="#">Facebook</a> |
+                    <a href="#">Instagram</a> |
+                    <a href="#">Twitter</a>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Información Legal</h4>
+                <p>
+                    <a href="#">Política de privacidad</a><br>
+                    <a href="#">Términos y condiciones</a><br>
+                    <a href="#">Devoluciones</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Piezas Automotrices. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

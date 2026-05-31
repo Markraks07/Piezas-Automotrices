@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Piezas Automotrices</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo">
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li class="dropdown">
+                        <a href="productos.html">Productos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="productos.html?categoria=neumáticos">Neumáticos</a></li>
+                            <li><a href="productos.html?categoria=llantas">Llantas</a></li>
+                            <li><a href="productos.html?categoria=baterías">Baterías</a></li>
+                            <li><a href="productos.html?categoria=aceites">Aceites</a></li>
+                            <li><a href="productos.html?categoria=frenos">Frenos</a></li>
+                            <li><a href="productos.html?categoria=transmisión">Transmisión</a></li>
+                            <li><a href="productos.html?categoria=accesorios">Accesorios</a></li>
+                            <li><a href="productos.html?categoria=iluminación">Iluminación</a></li>
+                            <li><a href="productos.html?categoria=aerodinámica">Aerodinámica</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                </ul>
+            </nav>
+
+            <input type="text" id="buscador" placeholder="Buscar productos...">
+
+            <a href="carrito.html" class="carrito" id="carrito-link">🛒 <span id="carrito-count">(0)</span></a>
+        </div>
+    </header>
+    <section id="inicio">
+        <div class="hero">
+            <h1>Bienvenido a Piezas Automotrices</h1>
+            <p>Tu tienda online de confianza para piezas de coches y motos</p>
+            <div class="hero-buttons">
+                <a href="productos.html" class="btn">Explorar productos</a>
+                <a href="about.html" class="btn btn-secondary">Sobre nosotros</a>
+                <a href="productos.html" class="btn">Ver ofertas</a>
+            </div>
+        </div>
+    </section>
+    <section id="categorias">
+        <h2>Categorías Principales</h2>
+        <div class="categorias-box">
+            <div class="categoria">
+                <img src="img/neumaticos.png" alt="Neumáticos">
+                <h3>Neumáticos</h3>
+                <p>Encuentra neumáticos de alta calidad para coches y motos.</p>
+                <a href="productos.html?categoria=neumáticos" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/llantas.png" alt="Llantas">
+                <h3>Llantas</h3>
+                <p>Amplia selección de llantas para mejorar el rendimiento y estilo.</p>
+                <a href="productos.html?categoria=llantas" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/baterias.jpg" alt="Baterías">
+                <h3>Baterías</h3>
+                <p>Baterías duraderas para mantener tu vehículo en marcha.</p>
+                <a href="productos.html?categoria=baterías" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/aceites.png" alt="Aceites">
+                <h3>Aceites</h3>
+                <p>Aceites de alta calidad para el cuidado de tu motor.</p>
+                <a href="productos.html?categoria=aceites" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/frenos.png" alt="Frenos">
+                <h3>Frenos</h3>
+                <p>Frenos de alta calidad para garantizar la seguridad en la carretera.</p>
+                <a href="productos.html?categoria=frenos" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/transmision.webp" alt="Transmisión">
+                <h3>Transmisión</h3>
+                <p>Fluidos de transmisión de alta calidad para el rendimiento óptimo.</p>
+                <a href="productos.html?categoria=transmisión" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/accesorios.jpg" alt="Accesorios">
+                <h3>Accesorios</h3>
+                <p>Accesorios para mejorar la estética y funcionalidad de tu vehículo.</p>
+                <a href="productos.html?categoria=accesorios" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/iluminacion.jpg" alt="Iluminación">
+                <h3>Iluminación</h3>
+                <p>Luces de alta calidad para mejorar la visibilidad y seguridad en la carretera.</p>
+                <a href="productos.html?categoria=iluminación" class="btn">Ver productos</a>
+            </div>
+            <div class="categoria">
+                <img src="img/aerodinamica.jpg" alt="Aerodinámica">
+                <h3>Aerodinámica</h3>
+                <p>Componentes de aerodinámica para mejorar el rendimiento y eficiencia de tu vehículo.</p>
+                <a href="productos.html?categoria=aerodinámica" class="btn">Ver productos</a>
+            </div>
+        </div>
+    </section>
+    <section id="productos-destacados">
+        <h2>Productos Destacados</h2>
+        <div class="productos-box">
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/71NXNT0kpgL._AC_UF894,1000_QL80_.jpg" alt="Neumáticos">
+                <h3>Neumáticos Premium</h3>
+                <p class="precio">199.99€</p>
+                <p>Neumáticos diseñados para ofrecer un agarre excepcional y durabilidad.</p>
+                <div class="producto-buttons">
+                    <a href="producto.html?id=1" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="1">Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/71VWXHZHgTL.jpg" alt="Aceites">
+                <h3>Aceites Motor Premium</h3>
+                <p class="precio">49.99€</p>
+                <p>Aceites de alta calidad para el cuidado de tu motor.</p>
+                <div class="producto-buttons">
+                    <a href="producto.html?id=2" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="2">Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <img src="https://www.endado.com/blog/wp-content/uploads/2014/08/disco-de-freno.jpg" alt="Frenos">
+                <h3>Pastillas de Freno</h3>
+                <p class="precio">89.99€</p>
+                <p>Frenos de alta calidad para un frenado seguro y eficiente.</p>
+                <div class="producto-buttons">
+                    <a href="producto.html?id=3" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="3">Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <img src="https://correos-market.ams3.cdn.digitaloceanspaces.com/prod-new/uploads/correos-marketplace-shop/1/product/81135-ufx1e8gr-volta-bateria-de-coche-75ah-680a-volta-c-750d-classic-plus-1.jpg"
+                    alt="Baterías">
+                <h3>Batería de Coche</h3>
+                <p class="precio">129.99€</p>
+                <p>Baterías de alta calidad para un arranque confiable y rendimiento óptimo.</p>
+                <div class="producto-buttons">
+                    <a href="producto.html?id=4" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="4">Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <img src="https://cdn.autodoc.de/thumb?id=12762782&m=0&n=0&lng=es&rev=94077986" alt="Transmisión">
+                <h3>Fluido de Transmisión</h3>
+                <p class="precio">39.99€</p>
+                <p>Fluidos de transmisión de alta calidad para rendimiento óptimo.</p>
+                <div class="producto-buttons">
+                    <a href="producto.html?id=5" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="5">Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <img src="https://img.vevorstatic.com/es%2F110LHJWY000000001V0%2Fgoods_img-v6%2Frear-spoiler-m100-9.jpg?timestamp=1736850590000&format=webp&format=webp"
+                    alt="Aerodinámica">
+                <h3>Spoiler Aerodinámico</h3>
+                <p class="precio">259.99€</p>
+                <p>Componentes de aerodinámica para mejorar el rendimiento y eficiencia.</p>
+                <div class="producto-buttons">
+                    <a href="producto.html?id=6" class="btn">Ver detalles</a>
+                    <button class="btn btn-primary" data-product="6">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="por-que-elegirnos">
+        <h2>¿Por qué elegirnos?</h2>
+        <div class="razones-box">
+            <div class="razon">
+                <h3>✅ Garantía</h3>
+                <p>Todos nuestros productos tienen garantía de calidad</p>
+            </div>
+            <div class="razon">
+                <h3>🚚 Envío Rápido</h3>
+                <p>Envíos rápidos y seguros a toda España</p>
+            </div>
+            <div class="razon">
+                <h3>💳 Pago Seguro</h3>
+                <p>Ofrecemos múltiples métodos de pago seguros</p>
+            </div>
+            <div class="razon">
+                <h3>📞 Soporte 24/7</h3>
+                <p>Atención al cliente disponible las 24 horas del día</p>
+            </div>
+        </div>
+    </section>
+    <section id="newsletter">
+        <h2>Suscríbete a nuestro boletín</h2>
+        <p>Recibe ofertas exclusivas y novedades directamente en tu email</p>
+        <form id="form-newsletter">
+            <input type="email" placeholder="Tu email" required>
+            <button type="submit" class="btn">Suscribirse</button>
+        </form>
+    </section>
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <div class="contacto-content">
+            <div class="contacto-info">
+                <h3>📍 Ubicación</h3>
+                <p>Calle Principal 123, Ciudad</p>
+
+                <h3>📞 Teléfono</h3>
+                <p>+34 900 123 456</p>
+
+                <h3>📧 Email</h3>
+                <p>info@piezasautomotrices.com</p>
+
+                <h3>⏰ Horario</h3>
+                <p>Lunes a Viernes: 9:00 - 18:00<br>Sábado: 10:00 - 14:00</p>
+            </div>
+            <form id="formulario-contacto">
+                <input type="text" id="nombre-contacto" placeholder="Tu nombre" required>
+                <input type="email" id="email-contacto" placeholder="Tu email" required>
+                <input type="tel" id="telefono-contacto" placeholder="Tu teléfono" required>
+                <textarea id="mensaje-contacto" placeholder="Tu mensaje" required></textarea>
+                <button type="submit" class="btn">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Sobre Nosotros</h4>
+                <p>Somos la tienda online líder en piezas automotrices de calidad.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <p>
+                    <a href="#">Facebook</a> |
+                    <a href="#">Instagram</a> |
+                    <a href="#">Twitter</a>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Información Legal</h4>
+                <p>
+                    <a href="#">Política de privacidad</a><br>
+                    <a href="#">Términos y condiciones</a><br>
+                    <a href="#">Devoluciones</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Piezas Automotrices. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
